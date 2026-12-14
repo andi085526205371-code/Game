@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="starGold" x1="160" y1="120" x2="352" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)"/>
+  <circle cx="256" cy="256" r="176" fill="#FFFFFF" fill-opacity="0.16"/>
+  <path d="M256 96L302 189L405 204L330 277L348 380L256 331L164 380L182 277L107 204L210 189L256 96Z" fill="url(#starGold)" stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round"/>
+  <circle cx="226" cy="242" r="14" fill="#1E293B"/>
+  <circle cx="286" cy="242" r="14" fill="#1E293B"/>
+  <circle cx="230" cy="238" r="4" fill="#FFFFFF"/>
+  <circle cx="290" cy="238" r="4" fill="#FFFFFF"/>
+  <path d="M234 276C244 290 268 290 278 276" stroke="#1E293B" stroke-width="12" stroke-linecap="round"/>
+</svg>
